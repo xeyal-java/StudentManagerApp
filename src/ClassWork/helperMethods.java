@@ -1,7 +1,7 @@
 package ClassWork;
 import java.util.Scanner;
 
-public class helperMethods {
+public class helperMethods {//This class contains the methods for the switch cases.
 
     public static void addMethod(StudentManager manager,Scanner sc) {
         System.out.println("Enter student name: ");
@@ -71,10 +71,7 @@ public class helperMethods {
     }
     public static void exitMethod() {
         System.out.println("Program stopped.");
-    }
 
-
-
-
+}
 }
 
